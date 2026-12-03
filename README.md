@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-An interactive Sales Performance Analytics Dashboard built using Microsoft Excel to analyze sales performance across multiple cities and sales executives.
+An interactive Sales Performance Analytics Dashboard developed using Microsoft Excel to analyze sales performance across multiple cities and sales executives.
 
-The dashboard helps track total sales, target achievement, and performance gaps through interactive filters, tables, and visualizations.
+The project transforms raw sales data into meaningful insights using Excel formulas, charts, interactive filters, VBA, and macros.
 
 ## Dashboard Preview
 
@@ -13,10 +13,12 @@ The dashboard helps track total sales, target achievement, and performance gaps 
 ## Tools & Technologies
 
 - Microsoft Excel
+- VBA (Visual Basic for Applications)
+- Excel Macros
 - Excel Formulas
 - Data Analysis
 - Data Visualization
-- Interactive Filters
+- Interactive Filters and Slicers
 - Excel Charts
 
 ## Dashboard Features
@@ -26,6 +28,12 @@ The dashboard helps track total sales, target achievement, and performance gaps 
 - **Target Achievement Analysis:** Track the percentage of sales targets achieved.
 - **Target Gap Analysis:** Identify how far sales executives are from achieving their targets.
 - **Interactive Visualizations:** Explore sales performance using bar charts, pie charts, and line charts.
+
+## VBA & Macro Implementation
+
+- Used VBA (Visual Basic for Applications) within the Excel workbook.
+- Included macro-enabled functionality in the project.
+- Incorporated VBA code to support Excel automation and dashboard functionality.
 
 ## Key Metrics
 
@@ -37,12 +45,12 @@ The dashboard helps track total sales, target achievement, and performance gaps 
 
 ## Workbook Structure
 
-The project contains one Excel workbook with two worksheets:
+The project contains a single macro-enabled Excel workbook with two worksheets:
 
 | Worksheet | Description |
 |---|---|
-| DASHBOARD | Interactive dashboard with sales summaries, charts, and regional filters |
-| RAW DATA | Raw sales records used for analysis and dashboard visualizations |
+| DASHBOARD | Interactive dashboard containing sales summaries, charts, and regional filters |
+| RAW DATA | Raw sales records used for calculations and dashboard analysis |
 
 ## Project Folder Structure
 
@@ -64,20 +72,34 @@ sales-performance-analytics-dashboard/
 2. Open the Project folder.
 3. Download `sales-performance-dashboard.xlsm`.
 4. Open the workbook using Microsoft Excel desktop.
-5. Navigate to the DASHBOARD worksheet.
-6. Select different city filters to explore sales performance.
-7. Analyze sales figures, charts, and target achievement.
-8. Navigate to the RAW DATA worksheet to view the source records.
+5. Enable editing if prompted.
+6. Enable macros only if you trust the workbook and its source.
+7. Navigate to the DASHBOARD worksheet.
+8. Select different city filters to explore sales performance.
+9. Analyze sales figures, charts, and target achievement.
+10. Navigate to the RAW DATA worksheet to view the source records.
+
+**Note:** Microsoft Excel desktop is recommended for the best interactive experience. Some macros and Excel-specific features may not work in Excel Online or other spreadsheet applications.
 
 ## Learning Outcomes
 
-- Understanding and organizing raw sales data.
-- Analyzing sales performance across multiple regions.
-- Comparing sales executive performance.
+- Organizing and analyzing raw sales data.
+- Comparing sales performance across multiple regions.
 - Calculating and monitoring target achievement.
 - Creating interactive Excel dashboards.
-- Presenting data through meaningful visualizations.
+- Working with VBA and Excel macros.
+- Understanding Excel automation.
+- Presenting business data through meaningful visualizations.
+
+## Author
+
+Rishabh Trivedi
+Computer Engineering Student | Aspiring Data Analyst
+
+---
 
 **Project Category:** Data Analytics | Excel Dashboard
+
+**Tools:** Microsoft Excel | VBA | Macros
 
 **Status:** Completed
