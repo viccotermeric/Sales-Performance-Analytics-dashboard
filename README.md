@@ -8,7 +8,7 @@ The dashboard helps track total sales, target achievement, and performance gaps 
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](Screenshots/dashboard-preview.png)
+![Sales Performance Dashboard](sales-performance-dashboard.png)
 
 ## Tools & Technologies
 
